@@ -1,0 +1,888 @@
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: #071224;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Inter, Arial, sans-serif;
+  color: #f8fafc;
+}
+
+
+/* =========================================================
+   PAGE
+========================================================= */
+
+.booking-page {
+  width: 100%;
+  max-width: 1400px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 32px;
+  box-sizing: border-box;
+  background: #071224;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.page-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+
+.heading-content {
+  min-width: 0;
+}
+
+.eyebrow,
+.card-label {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #a5b4cc;
+}
+
+.page-heading h1 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.page-description {
+  margin: 10px 0 0;
+  color: #b6c2d4;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   HEADER CONTROLS
+========================================================= */
+
+.heading-controls {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.heading-controls .date-range-selector,
+.heading-controls .route-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 200px;
+  height: 65px;
+  box-sizing: border-box;
+}
+
+.heading-controls .date-range-selector label,
+.heading-controls .route-selector label {
+  height: 15px;
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: #a5b4cc;
+}
+
+.heading-controls .date-range-selector select,
+.heading-controls .route-selector .select-wrapper select {
+  width: 200px;
+  height: 44px;
+  box-sizing: border-box;
+  padding: 0 14px;
+  border: 1px solid #33445f;
+  border-radius: 8px;
+  background: #0d192d;
+  color: #f1f5f9;
+  font-size: 14px;
+  outline: none;
+}
+
+.heading-controls .route-selector .select-wrapper {
+  position: relative;
+  width: 200px;
+  height: 44px;
+}
+
+.heading-controls .route-selector .select-wrapper select {
+  padding-right: 40px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.heading-controls .route-selector .select-wrapper svg {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b6c2d4;
+  pointer-events: none;
+}
+
+.heading-controls .date-range-selector select:focus,
+.heading-controls .route-selector .select-wrapper select:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+
+/* =========================================================
+   KPI CARDS
+========================================================= */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.kpi-card {
+  padding: 20px;
+  background: #0d192d;
+  border: 1px solid #263750;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.kpi-card span {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: #a5b4cc;
+}
+
+.kpi-card strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 25px;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.kpi-card small {
+  display: block;
+  margin-top: 7px;
+  color: #9aa9bf;
+  font-size: 13px;
+}
+
+.kpi-card.highlight {
+  background: #101f39;
+  border-color: #31588f;
+}
+
+.kpi-card.highlight span {
+  color: #a5c7f5;
+}
+
+.kpi-card.highlight strong {
+  color: #60a5fa;
+}
+
+
+/* =========================================================
+   MAIN VISUAL ANALYSIS
+========================================================= */
+
+.visual-analysis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  width: 100%;
+  margin-top: 22px;
+  align-items: stretch;
+}
+
+.analysis-card {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background: #0b1729;
+  border: 1px solid #263750;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   CHART
+========================================================= */
+
+.chart-container {
+  width: 100%;
+  height: 100%;
+  padding: 18px;
+  margin: 0;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.chart-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.chart-header h2 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.chart-header p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #a5b4cc;
+}
+
+
+/* =========================================================
+   CHART / TABLE TOGGLE
+========================================================= */
+
+.view-toggle {
+  display: flex;
+  padding: 3px;
+  border: 1px solid #33445f;
+  border-radius: 8px;
+  background: #091426;
+}
+
+.view-toggle button {
+  border: none;
+  padding: 7px 13px;
+  border-radius: 6px;
+  background: transparent;
+  color: #9aa9bf;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-toggle button.active {
+  background: #15345d;
+  color: #60a5fa;
+}
+
+
+/* =========================================================
+   CHART LEGEND
+========================================================= */
+
+.chart-legend {
+  display: flex;
+  gap: 24px;
+  margin: 14px 0 0 12px;
+  font-size: 12px;
+  color: #b6c2d4;
+}
+
+.chart-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.legend-line {
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+}
+
+.current-line {
+  background: #8b5cf6;
+}
+
+.baseline-line {
+  height: 0;
+  border-top: 1px dashed #38bdf8;
+}
+
+
+/* =========================================================
+   GRAPH
+========================================================= */
+
+.chart {
+  width: 100%;
+  height: 315px;
+  margin-top: 8px;
+}
+
+
+/* =========================================================
+   GRAPH DATA LABELS
+========================================================= */
+
+.chart-data-labels {
+  display: flex;
+  justify-content: space-around;
+  margin-top: -320px;
+  margin-bottom: 295px;
+  pointer-events: none;
+}
+
+.chart-data-point {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.booking-table-wrapper {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.booking-table th {
+  padding: 13px;
+  text-align: left;
+  color: #a5b4cc;
+  background: #101d31;
+  border-bottom: 1px solid #33445f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.booking-table td {
+  padding: 14px 13px;
+  color: #e2e8f0;
+  border-bottom: 1px solid #263750;
+  font-size: 14px;
+}
+
+.booking-table td:nth-child(2) {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.booking-table td:nth-child(3) {
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   FARE COMPOSITION
+========================================================= */
+
+.fare-card {
+  width: 100%;
+  height: 100%;
+  padding: 18px;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.fare-card h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.fare-description {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #a5b4cc;
+}
+
+
+/* =========================================================
+   DONUT + FARE BREAKDOWN
+========================================================= */
+
+.fare-composition-layout {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.fare-donut {
+  width: 100%;
+  height: 220px;
+  min-width: 0;
+}
+
+.fare-donut svg {
+  overflow: visible;
+}
+
+
+/* =========================================================
+   DONUT CENTER
+========================================================= */
+
+.donut-total-label {
+  fill: #a5b4cc;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.donut-total-value {
+  fill: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FARE BREAKDOWN
+========================================================= */
+
+.fare-breakdown {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 2px;
+}
+
+.fare-breakdown-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 0;
+  border-bottom: 1px solid #263750;
+}
+
+.fare-breakdown-item:last-child {
+  border-bottom: none;
+}
+
+.fare-item-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.fare-color-dot {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.fare-item-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #dbe4f0;
+  white-space: nowrap;
+}
+
+.fare-item-numbers {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.fare-item-numbers strong {
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.fare-item-numbers span {
+  font-size: 11px;
+  color: #9aa9bf;
+}
+
+.fare-footer {
+  margin: 6px 0 0;
+  font-size: 10px;
+  color: #7f8da5;
+}
+
+
+/* =========================================================
+   BOOKING WINDOW INSIGHTS
+========================================================= */
+
+.window-section {
+  margin-top: 30px;
+}
+
+.section-heading {
+  margin-bottom: 16px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.section-heading p {
+  margin: 6px 0 0;
+  color: #a5b4cc;
+  font-size: 13px;
+}
+
+.window-insight-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.window-insight-card {
+  padding: 16px;
+  background: #0d192d;
+  border: 1px solid #263750;
+  border-radius: 10px;
+}
+
+.window-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.window-label {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.window-card-header p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #9aa9bf;
+}
+
+.window-trend {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: #172338;
+  color: #b6c2d4;
+}
+
+.window-trend.trend-up {
+  background: #2b1820;
+  color: #f87171;
+}
+
+.window-trend.trend-down {
+  background: #10271f;
+  color: #34d399;
+}
+
+.window-fare {
+  margin-top: 17px;
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.window-comparison {
+  display: inline-block;
+  margin-top: 7px;
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: #2b1820;
+  color: #f87171;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.window-insight {
+  margin-top: 13px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #a5b4cc;
+}
+
+
+/* =========================================================
+   MARKET INDICATORS
+========================================================= */
+
+.market-section {
+  margin-top: 30px;
+}
+
+.market-indicator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.market-indicator-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  box-sizing: border-box;
+  background: #0d192d;
+  border: 1px solid #263750;
+  border-radius: 10px;
+}
+
+.market-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.confidence-icon {
+  background: #102d25;
+  color: #34d399;
+}
+
+.premium-icon {
+  background: #102745;
+  color: #60a5fa;
+}
+
+.elasticity-icon {
+  background: #2d2113;
+  color: #fbbf24;
+}
+
+.pressure-icon {
+  background: #211936;
+  color: #a78bfa;
+}
+
+.market-indicator-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.market-indicator-content span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #a5b4cc;
+}
+
+.market-indicator-content strong {
+  font-size: 23px;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.market-indicator-content small {
+  font-size: 12px;
+  line-height: 1.45;
+  color: #9aa9bf;
+}
+
+
+/* =========================================================
+   GENERAL CONTRAST
+========================================================= */
+
+input,
+select,
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .window-insight-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .market-indicator-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fare-composition-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .fare-donut {
+    max-width: 270px;
+    margin: 0 auto;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE - SMALL TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .visual-analysis {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .booking-page {
+    padding: 18px;
+  }
+
+  .page-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .page-heading h1 {
+    font-size: 27px;
+  }
+
+  .page-description {
+    font-size: 14px;
+  }
+
+  .heading-controls {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .heading-controls .date-range-selector,
+  .heading-controls .route-selector {
+    width: 100%;
+  }
+
+  .heading-controls .date-range-selector select,
+  .heading-controls .route-selector .select-wrapper,
+  .heading-controls .route-selector .select-wrapper select {
+    width: 100%;
+  }
+
+  .kpi-grid,
+  .window-insight-grid,
+  .market-indicator-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fare-composition-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .fare-donut {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .chart-header h2,
+  .fare-card h2 {
+    font-size: 16px;
+  }
+
+  .chart {
+    height: 300px;
+  }
+}
+
+
+/* =========================================================
+   RESPONSIVE - VERY SMALL
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .booking-page {
+    padding: 12px;
+  }
+
+  .page-heading h1 {
+    font-size: 24px;
+  }
+
+  .heading-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .heading-controls .date-range-selector,
+  .heading-controls .route-selector {
+    width: 100%;
+  }
+
+  .chart-container,
+  .fare-card {
+    padding: 14px;
+  }
+
+  .chart {
+    height: 280px;
+  }
+
+  .kpi-card strong {
+    font-size: 24px;
+  }
+
+  .window-fare {
+    font-size: 20px;
+  }
+
+  .market-indicator-content strong {
+    font-size: 22px;
+  }
+}
